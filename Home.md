@@ -50,7 +50,7 @@ The project will also demonstrate how a custom peripheral driver and its support
 - Application code will be hosted in a repository at [TBD].
 
 ## Team project members
-JayanthBalan
+**JayanthBalan** (Solo Project)
 
 ## Project Schedule
 [Schedule Page](https://github.com/users/JayanthBalan/projects/1)
