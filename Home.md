@@ -35,8 +35,8 @@ The primary objective is to demonstrate practical Embedded Linux engineering acr
 [TBD]
 
 ## Source Code Organization
-Yocto Repository will be hosted at [TBD].
-Application code will be hosted in a repository at [TBD].
+- Yocto Repository will be hosted at [TBD].
+- Application code will be hosted in a repository at [TBD].
 
 ## Team project members
 JayanthBalan
