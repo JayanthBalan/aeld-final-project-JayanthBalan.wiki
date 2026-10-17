@@ -8,6 +8,14 @@ Development will be divided into three sprints. QEMU will be used to test the us
 
 The primary objective is to demonstrate practical Embedded Linux engineering across kernel-space development, userspace interfaces, Device Tree configuration, Yocto integration, and physical hardware bring-up.
 
+## Problem Statement
+Embedded Linux systems frequently interact with external peripherals through hardware buses such as SPI, I²C, and UART. A working peripheral integration requires more than writing an application that processes sensor data: the operating system must correctly identify and configure the device, communicate with its hardware interface, handle errors, and provide a usable interface to applications.
+
+This project addresses that problem through an RFID-based access-control demonstrator.
+
+Rather than relying entirely on an existing userspace RFID library, the project will implement a custom Linux kernel driver for the MFRC522. The driver will manage the hardware-facing operations and expose card events through a defined kernel/userspace interface. A separate userspace service will implement the access-control policy.
+
+The project will also demonstrate how a custom peripheral driver and its supporting application can be packaged into a reproducible embedded Linux image using Yocto.
 
 ## Specifications
 * **Target Build System:** Yocto Project
