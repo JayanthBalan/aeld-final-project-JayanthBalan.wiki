@@ -15,57 +15,31 @@ The primary objective is to demonstrate practical Embedded Linux engineering acr
 * **External Peripherals:** MFRC522 RFID reader module
 * **Hardware Interface:** SPI wired protocol
 
-Reference Open Source Projects
+## Reference Open Source Projects
 [TBD]
 
-Previously Discussed Content
+## Previously Discussed Content
 * QEMU
 * Character Device Driver
 * Linux POSIX Application Programming
-* 
+* Kernel Modules
+* Yocto
 
-New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+## New Content
+* MFRC522 RFID Reader Driver
+* Device Tree
+* Hardware Integration
+* SPI protocol
 
-Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+## Shared Material
+[TBD]
 
-Source Code Organization
-TBD: Modify the content below:
+## Source Code Organization
+Yocto Repository will be hosted at [TBD].
+Application code will be hosted in a repository at [TBD].
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+## Team project members
+JayanthBalan
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-Team project members:
-TBD: list members. List high level role in the project for each member
-
-Schedule Page
-TBD: Include link to shared schedule wiki page below.
-
-Pages 4
-Find a page or section…
-[Home](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki)
-[Dan's Final Project Video](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Dan's-Final-Project-Video)
-[Final Project Assignment Schedule Page Tempate](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Final-Project-Assignment-Schedule-Page-Tempate)
-[Project Overview](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview)
-[Overview](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#overview)
-[Target Build System](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#target-build-system)
-[Hardware Platform](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#hardware-platform)
-[Open Source Projects Used](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#open-source-projects-used)
-[Previously Discussed Content](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#previously-discussed-content)
-[New Content](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#new-content)
-[Shared Material](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#shared-material)
-[Source Code Organization](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#source-code-organization)
-[Group Overview](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#group-overview)
-[Team project members:](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#team-project-members)
-[Schedule Page](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#schedule-page)
-Clone this wiki locally
-https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes.wiki.git
-Footer
-©
+## Project Schedule
+[Schedule Page](https://github.com/users/JayanthBalan/projects/1)
