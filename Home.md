@@ -27,7 +27,7 @@ The project will also demonstrate how a custom peripheral driver and its support
 * **Hardware Interface:** SPI wired protocol
 
 ## Reference Open Source Projects
-[TBD]
+- [Arduino_MFRC522v2](https://github.com/OSSLibraries/Arduino_MFRC522v2)
 
 ## Previously Discussed Content
 * QEMU
@@ -46,8 +46,8 @@ The project will also demonstrate how a custom peripheral driver and its support
 [TBD]
 
 ## Source Code Organization
-- Yocto Repository will be hosted at [TBD].
-- Application code will be hosted in a repository at [TBD].
+- Yocto Repository will be hosted at [Custom-Linux-Kernel-Driver-for-SPI-Based-RFID-Integration](https://github.com/JayanthBalan/Custom-Linux-Kernel-Driver-for-SPI-Based-RFID-Integration.git).
+- Application code will be hosted in a repository at [Custom-Linux-Kernel-Driver-for-SPI-Based-RFID-Integration](https://github.com/JayanthBalan/Custom-Linux-Kernel-Driver-for-SPI-Based-RFID-Integration.git).
 
 ## Team project members
 **JayanthBalan** (Solo Project)
