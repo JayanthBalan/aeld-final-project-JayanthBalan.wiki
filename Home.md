@@ -43,7 +43,7 @@ The project will also demonstrate how a custom peripheral driver and its support
 * SPI protocol
 
 ## Shared Material
-[TBD]
+None
 
 ## Source Code Organization
 - Yocto Repository will be hosted at [Custom-Linux-Kernel-Driver-for-SPI-Based-RFID-Integration](https://github.com/JayanthBalan/Custom-Linux-Kernel-Driver-for-SPI-Based-RFID-Integration.git).
