@@ -56,4 +56,4 @@ None
 [Schedule Page](https://github.com/users/JayanthBalan/projects/1)
 
 ## Project Demo
-[Video](
+[Video](https://youtu.be/Wg1m6tbT4cI?si=wiq4FJZyD4BwCjYQ)
